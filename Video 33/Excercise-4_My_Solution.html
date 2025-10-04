@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            --main_color: rgb(200, 246, 246);
+            --color1: rgb(37, 183, 183);
+            --border1: 2px solid red;
+            --bg1: yellow;
+            --bg2: pink;
+        }
+        body{
+            background-color: var(--main_color);
+        }
+        nav{
+            background-color: var(--color1);
+        }
+        nav ul {
+            display:flex;
+        }
+        ul li {
+            list-style: none;
+            padding: 10px;
+            border: 2px solid grey;
+            margin: 20px;
+            width: 100px;
+            border-radius: 25px;
+            background-color: greenyellow;
+        }
+        .li_2{
+            background-color: var(--bg1);
+        }
+        .li_3{
+            background-color: var(--bg2);
+            border: var(--border1);
+        }
+    </style>
+</head>
+<body>
+    <!-- Create a multicolor website which can change color using CSS Variables -->
+    <header>
+        <h1>Excercise-4 -  My Solutions</h1>
+        <nav>
+            <ul>
+                <li class="li_1">Home</li>
+                <li class="li_2">About</li>
+                <li class="li_3">Contact</li>
+            </ul>
+        </nav>
+    </header>
+</body>
+</html>

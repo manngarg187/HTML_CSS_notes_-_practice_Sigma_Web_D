@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        /* Pro Tip: I have told you all these things and I am telling you one thing that whenever you write your CSS classes or styles Ensure that you never leave any confusion in the mind of any reader or fellow programmer, Means why do you have to target any element again and again, why do you have to write classes, Means you are saying that the color of H1 should be red and you are saying that for the same class element also that this thing should happen. Why do you have to do this? Make your websites simple. If you have targeted someone with ID, then you are sure that I don't have to overwrite it, That's why I am using such a specific selector. Avoid inline styles because overwriting it is only possible with importance. And avoid importance too because we don't want to go so specific in our webpages. you try to use classes so that you can reuse, you can put different classes in different elements and whatever properties are there in those classes you have to apply them so you can apply them easily so I hope you are understanding what I am trying to say here. */
+
+
+        /* The specificity of this selector is 1  */
+        h1 {
+            color: aqua;
+        }
+
+        /* The specificity of this selector is 10  */
+        .cpurple {
+            color: purple;
+        }
+
+        /* The specificity of this selector is 1 + 10 = 11  */
+        h1.yellow {
+            color: yellow;
+        }
+
+        /* This is an example of attribute selector. The specificity of this selector is 10 */
+        [data-x=a] {
+            color: maroon;
+        }
+
+        /* The specificity of this selector is 10  */
+        .cred {
+            color: red;
+        }
+
+        /* The specificity of this selector is 1 + 10 + 10 + 10 + 10 = 41 , Detailed Solution: Element selectors: a contributes 1 point.
+Class selectors: .harryclass and .rohan-class each contributes 10 points, totaling 20 points.
+Attribute selector: [href] contributes 10 points.
+Pseudo-class: :hover adds another 10 points.*/
+        a.harryclass.rohan-class[href]:hover {
+            color: blueviolet;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1 class="yellow cred cpurple" data-x="a">CSS Specificity</h1>
+    </div>
+</body>
+
+</html>

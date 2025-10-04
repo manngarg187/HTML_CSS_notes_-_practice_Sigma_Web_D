@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on CSS Selectors</title>
+    <style>
+
+        
+        /* .box:first-child{
+            background-color: red;
+            Note: here it means that if .box apna parent ka first child hai tho background color red lag jayaga
+        } */
+
+        /* .box::first-line{
+            color: yellow;
+        } */
+
+        /* .boxes *{
+            color: blue;
+            border: 2px solid black;
+        }
+
+        p, a, .box, [data-color="primary"]{
+            padding-top: 45px;
+        } */
+
+        /* .box:nth-child(odd){
+            background-color: blue;
+        } */
+
+        /* .box:nth-last-child(2){
+            background-color: red;
+        } */
+
+/* ChatGPT
+In CSS, the single colon (:) and double colon (::) syntaxes are used to denote different types of pseudo-classes and pseudo-elements. Understanding the distinction between these two syntaxes and when to use each is essential for writing effective and standards-compliant CSS.
+
+Pseudo-Classes vs. Pseudo-Elements
+Pseudo-Classes: Single colon (:) is used for pseudo-classes. Pseudo-classes are used to define a special state of an element.
+Pseudo-Elements: Double colon (::) is used for pseudo-elements. Pseudo-elements are used to style specific parts of an element. */
+
+        .boxes::before {
+            content: "Harry is good";
+            color: blue;
+        }
+
+        .boxes::after {
+            content: "Sigma course is also good";
+            color: red;
+        }
+
+        ::selection {
+            background-color: black;
+            color: aqua;
+        }
+        /* This is an exception where the double colon is used, even though ::selection behaves more like a pseudo-class.
+The ::selection pseudo-element applies styles to the part of a document that has been highlighted (selected) by the user. */
+
+        .box::first-letter {
+            color: peru;
+            font-size: 45px;
+            background-color: greenyellow;
+        }
+
+        input::placeholder {
+            color: rgb(14, 227, 46);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+        <div data-color="primary" class="box">I am first box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">Hey I am a box</div>
+        <input type="text" placeholder="Type your name here">
+    </div>
+</body>
+
+</html>

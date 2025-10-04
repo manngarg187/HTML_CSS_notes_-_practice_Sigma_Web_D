@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+        .box{
+            background-color: aqua;
+        }
+        .box1{
+            color:yellow;
+            padding: 10px;
+            margin: 25px;
+            border: 2px solid blue;
+            height: 200px;
+            box-sizing: border-box;
+            /* Note: When we write only height: 200px then our content size becomes 200px, but when write height: 200px and box-sizing=border-box, then 200px is the combined height of content height + upper padding + lower padding + upper border + lower border, and remember that it does not include margin within it. */
+        }
+        .box2{
+            color:red;
+            padding: 10px;
+            margin: 25px;
+            border: 2px solid orangered;
+            height: 200px;
+            box-sizing: border-box;
+        }
+        /* Concept: Margin Collape - It means that if border of 2 elements collapse then jo wi maximum margin hai vo ek bar lagagi */
+    </style>
+</head>
+
+<!-- Note: Everything inside CSS is in form of box only, chahe vo div ho ya span ho, etc...all the elements we have made from html are all box -->
+
+<body>
+    <div class="box box1">I am a Box</div>
+    <div class="box box2">I am Another Box</div>
+
+    <!-- • We cannot assign multiple IDs to the element, ID of the element must be unique.
+    • If we set box-sizing property to border-box it means the borders and paddings are now included in the total width and total height of the element. -->
+
+</body>
+</html>
